@@ -18,7 +18,7 @@ export default function Footer() {
             <div className="flex gap-4">
               {/* Social placeholders */}
               <div className="w-10 h-10 rounded-full bg-background border border-white/10 flex items-center justify-center text-muted-foreground hover:text-yellow-400 hover:border-yellow-400/50 transition-colors cursor-pointer">𝕏</div>
-              <div className="w-10 h-10 rounded-full bg-background border border-white/10 flex items-center justify-center text-muted-foreground hover:text-yellow-400 hover:border-yellow-400/50 transition-colors cursor-pointer">In</div>
+              <a href="https://www.linkedin.com/company/salus-cloud/" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-background border border-white/10 flex items-center justify-center text-muted-foreground hover:text-yellow-400 hover:border-yellow-400/50 transition-colors cursor-pointer">In</a>
               <div className="w-10 h-10 rounded-full bg-background border border-white/10 flex items-center justify-center text-muted-foreground hover:text-yellow-400 hover:border-yellow-400/50 transition-colors cursor-pointer">Gh</div>
             </div>
           </div>
